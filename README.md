@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 07-12-2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,40 +11,58 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.	Open Autodesk Fusion 360 and create a new design.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+<img width="810" height="1080" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/ff977e9e-5010-4a58-8db2-3af145cda367" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+2.	Select Sketch → Create Sketch and choose the Front (XZ) Plane.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="1920" height="1080" alt="Screenshot 2026-10-11 204032" src="https://github.com/user-attachments/assets/5d9adfbd-5d07-4bfe-9cd8-b9cba117bddf" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+   
+3.Select the Line tool and draw the vertical centreline, which will be used as the axis of revolution.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="854" height="629" alt="Screenshot (21)" src="https://github.com/user-attachments/assets/1746317d-66d2-422f-96ee-1179cd77e0a6" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
 
-7.Use extrude option to convert 3D model from sketch
+4. Draw the bottom base portion of the glass using the Line tool. Set the horizontal dimension to 1.366m.
+5. Give the bottom base a thickness of 0.148m and draw the remaining connecting line segments.
+6. Draw the vertical stem portion of the glass with a height of 1.501m.
+7. Now draw a circle of radius 2.113m and use coincident tool to coincident the circle and the line.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+<img width="568" height="321" alt="WhatsApp Image 2026-12-07 at 21 14 27" src="https://github.com/user-attachments/assets/2df72da4-adfc-4e53-9dc6-7dd33571a95e" />
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
 
-## INPUT:
+8. Apply the inner curved radius as 2.113m and the outer curved radius as 2.261m.
+9. Set the upper portion center point dimensions according to 0.721 inches and 0.148m.
+10. Set the vertical distance of the upper portion center point to 1.986m and maintain the  overall height of the profile as 3.520m.
+11. Set the remaining horizontal portion to 0.123m.
+12. Click Finish Sketch after completing the cross-sectional profile.
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+<img width="261" height="326" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/a17ab3bf-3727-47e6-8ff8-3a0624cbf653" />
+	
+13. Select Create → Revolve from the Solid toolbar.
+
+<img width="454" height="806" alt="Screenshot      (82)" src="https://github.com/user-attachments/assets/7e6bfd67-0905-427e-988f-30f3203c013e" />
+
+14. Select the closed sketch profile and choose the vertical centreline as the axis of revolution.
+15. Set the revolution angle to 360 degrees and select the appropriate operation.
+16. Click OK to generate the 3D model.
+17. After Finishing the sketch ,Click File>New>Drawing to create a drawing file.
+
+<img width="330" height="391" alt="WhatsApp Image 2026-11-29 at 15 59 20" src="https://github.com/user-attachments/assets/05eed733-ca13-4a9c-b125-752699ac1b49" />
+
+18. Place the required views of the projection and Mark the dimensions.
+
+<img width="649" height="641" alt="Screenshot 2026-12-07 210717" src="https://github.com/user-attachments/assets/e6f8a16d-5d76-4cfe-941c-62ddbaa4ae3e" />
+
 
 ## OUTPUT:
+
+<img width="1016" height="712" alt="Screenshot 2026-12-07 210637" src="https://github.com/user-attachments/assets/c88bb344-d4e8-4a0e-b912-0a707b3b7454" />
 
 
 ## RESULT:
 Thus, the cut section for solid model is created.
-
 
