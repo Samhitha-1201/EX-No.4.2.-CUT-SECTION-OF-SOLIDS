@@ -40,12 +40,10 @@ To create the solid model from given drawing and section the solid model
 11. Set the remaining horizontal portion to 0.123m.
 12. Click Finish Sketch after completing the cross-sectional profile.
 
-<img width="261" height="326" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/a17ab3bf-3727-47e6-8ff8-3a0624cbf653" />
+<img width="496" height="983" alt="Screenshot (14)" src="https://github.com/user-attachments/assets/a0b7bb76-2a83-4bfd-9e9b-118ad1f3894b" />
+
 	
 13. Select Create → Revolve from the Solid toolbar.
-
-<img width="454" height="806" alt="Screenshot      (82)" src="https://github.com/user-attachments/assets/7e6bfd67-0905-427e-988f-30f3203c013e" />
-
 14. Select the closed sketch profile and choose the vertical centreline as the axis of revolution.
 15. Set the revolution angle to 360 degrees and select the appropriate operation.
 16. Click OK to generate the 3D model.
